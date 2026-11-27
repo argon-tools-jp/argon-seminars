@@ -1,6 +1,6 @@
 {
   "month": "2026",
-  "updated_at": "2026-10-31",
+  "updated_at": "2026-11-28",
   "show_from": "2026-11-01",
   "host": {
     "name": "門脇 幸平",
@@ -16,6 +16,15 @@
       "description": "板前さんを招いた、お寿司のクリスマスパーティー🍣🎄\n株式会社mug・合同会社io　代表取締役　片伊木様\nと門脇の共同主催イベント！\n\n参加費 12,000円（お寿司・お飲み物付き）\n定員20名／申込期限 12/5(土)",
       "signup_url": "https://argon-salon-xmas-1211.netlify.app/",
       "signup_label": "詳細"
+    },
+    {
+      "date": "2026-12-21",
+      "start_time": "18:00",
+      "location": "東京",
+      "title": "たまり場忘年会",
+      "signup_url": "https://line.me/ti/g2/hr5vXT3nr3F7ZmXISORquREWK1818TSPD82S3g?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+      "signup_label": "LINEグループで参加",
+      "brand": "tamariba"
     }
   ]
 }

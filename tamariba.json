@@ -1,6 +1,6 @@
 {
   "year": "2026",
-  "updated_at": "2026-10-31",
+  "updated_at": "2026-11-28",
   "show_from": "2026-11-01",
   "page_title": "サロンのたまり場 年間スケジュール",
   "events": [
@@ -28,6 +28,14 @@
       "title": "九州たまり場",
       "signup_url": "https://salon-tamariba.netlify.app/#line-cta",
       "signup_label": "ビギナープランで参加"
+    },
+    {
+      "date": "2026-12-21",
+      "start_time": "18:00",
+      "location": "東京",
+      "title": "たまり場忘年会",
+      "signup_url": "https://line.me/ti/g2/hr5vXT3nr3F7ZmXISORquREWK1818TSPD82S3g?utm_source=invitation&utm_medium=link_copy&utm_campaign=default",
+      "signup_label": "LINEグループで参加"
     }
   ],
   "line_groups": [
